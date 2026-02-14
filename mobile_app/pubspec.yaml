@@ -1,0 +1,49 @@
+name: mobile_app
+description: "A new Flutter project."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.4.3 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.6
+  webview_flutter: ^4.8.0
+  # For checking internet connection
+  connectivity_plus: ^6.0.3
+  # For local server to serve static assets
+  shelf: ^1.4.1
+  shelf_static: ^1.1.2
+  mime: ^1.0.5
+  # For making HTTP requests to backend
+  http: ^1.2.1
+  # For local storage
+  shared_preferences: ^2.2.2
+
+  # For accessing device location
+  geolocator: ^13.0.0
+  # For launching external URLs (browser, maps, dialer)
+  url_launcher: ^6.3.0
+  # For handling permissions
+  permission_handler: ^11.3.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+  flutter_native_splash: ^2.4.0
+
+flutter_native_splash:
+  color: "#ffffff"
+  image: assets/www/assets/favicon.ico
+  android_12:
+    image: assets/www/assets/favicon.ico
+    color: "#ffffff"
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/www/
+    - assets/www/assets/

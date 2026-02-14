@@ -1,0 +1,23 @@
+# Flutter/Dart ignore rules
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+build/
+
+# Android ignore rules
+android/**/generated/
+android/app/debug/
+android/app/release/
+android/app/profile/
+android/.gradle/
+android/local.properties
+android/project.properties
+android/Flutter/Generated.xcconfig
+android/Flutter/flutter_export_environment.sh
+
+# Web ignore rules (handled in root, but keeping for mobile_app locally)
+assets/www/*
+!assets/www/.keep
