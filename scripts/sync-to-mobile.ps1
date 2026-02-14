@@ -3,7 +3,7 @@
 
 $ErrorActionPreference = "Stop"
 
-$rootPath = Resolve-Path ".."
+$rootPath = Resolve-Path "$PSScriptRoot\.."
 $webDistPath = Join-Path $rootPath "dist"
 $mobileAssetsPath = Join-Path $rootPath "mobile_app/assets/www"
 
@@ -18,7 +18,8 @@ npm run build
 Write-Host "Step 2: Clearing old mobile assets..." -ForegroundColor Yellow
 if (Test-Path $mobileAssetsPath) {
     Remove-Item -Path "$mobileAssetsPath\*" -Recurse -Force
-} else {
+}
+else {
     New-Item -ItemType Directory -Path $mobileAssetsPath -Force
 }
 
